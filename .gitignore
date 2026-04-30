@@ -1,0 +1,27 @@
+frontend/node_modules/*
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+/pycache/*
+/__pycache/*
+**/*.pyc
+
+# Virtual environments
+.venv/
+.env.*
+venv/
+
+# IDE/editor configs
+.vscode/
+.idea/
+
+# Python packaging
+dist/
+build/
+*.egg-info/
+
+# Ignore sensitive config files if any
+.env
+
+# Ignore DS_Store files
+.DS_Store
