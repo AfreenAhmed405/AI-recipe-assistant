@@ -62,7 +62,7 @@ export default function ChatUI({ messages, onSend }) {
               {/* Avatar */}
               {m.role === 'assistant' ? (
                 <Avatar
-                  alt="Sous Duckling"
+                  alt="Smart Recipe Assistant"
                   sx={{
                     bgcolor: 'transparent',
                     width: 40,
@@ -76,7 +76,7 @@ export default function ChatUI({ messages, onSend }) {
                 <Avatar
                   alt="You"
                   sx={{
-                    bgcolor: '#FFC34D',
+                    bgcolor: '#3dcfff',
                     color: '#000',       // black text looks best on this shade
                     fontWeight: 'bold'
                   }}
@@ -94,7 +94,7 @@ export default function ChatUI({ messages, onSend }) {
                   borderRadius: 2,
                   bgcolor:
                     m.role === 'user'
-                      ? '#FFC34D'
+                      ? '#3dcfff'
                       : 'grey.200',
                   color:
                     m.role === 'user'

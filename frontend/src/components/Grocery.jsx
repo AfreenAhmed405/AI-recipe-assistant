@@ -103,10 +103,10 @@ export default function Grocery() {
     <Box sx={{ display: 'flex', flexDirection: 'column', gap: 4, mt: 2 }}>
       <div>
         <Typography variant="h1" gutterBottom>
-          Chef's <font color="#e78310">Market Run</font>
+         Smart Grocery List
         </Typography>
         <Typography>
-          I gathered all the ingredients you picked. Let's grab these goodies and whip up something delicious! 💛
+          Your ingredients are organized and ready.
         </Typography>
         {recipeNames.length > 0 && (
           <Typography variant="body2" sx={{ mt: 1, color: 'text.secondary' }}>
@@ -147,7 +147,7 @@ export default function Grocery() {
               <TableHead>
                 <TableRow
                   sx={{
-                    background: 'linear-gradient(90deg, #FF8A00 0%, #FFC34D 100%)',
+                    background: 'linear-gradient(90deg, #27e1fa 0%, #81fbe1 100%)',
                   }}
                 >
                   <TableCell sx={{ color: 'white', fontWeight: 'bold' }}>Ingredients</TableCell>

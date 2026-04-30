@@ -154,9 +154,9 @@ export default function Explore() {
     <Box sx={{ display: 'flex', flexDirection: 'column', gap: 4, mt: 2 }}>
       <div>
         <Typography variant="h1" gutterBottom>
-          Chef Curated <font color="#e78310">Must-haves</font>
+          Chef Curated Must-haves
         </Typography>
-        <Typography>Handpicked hits from across the culinary world, trending meals, crowd-pleasers, and fresh ideas to spark your next kitchen adventure. 💛</Typography>
+        <Typography>Discover trending recipes and AI-recommended crowd-pleasers tailored to your culinary preferences.</Typography>
       </div>
       <Box
         sx={{

@@ -14,19 +14,19 @@ const cardData = [
     img: '/instant_recipes.webp',
     title: 'Instant Recipes',
     description:
-      '“recipe for lasagna” → get ingredients and clear steps, instantly.',
+      '"High-protein dinner ideas" → Receive curated ingredients and optimized cooking steps in seconds.',
   },
   {
     img: '/substitutions.png',
-    title: 'Adaptive Substitutions',
+    title: 'Tailored to You',
     description:
-      '“I don\'t like mushrooms” → recipe regenerates to match your taste.',
+      'Swap ingredients on the fly. Whether it\'s an allergy or a preference, the assistant adjusts the recipe instantly.',
   },
   {
     img: '/flow.webp',
-    title: 'Keep the Flow',
+    title: 'Context-Aware Chat',
     description:
-      'The chat keeps context so you can iterate without repeating yourself.',
+      'Refine your meal plan through natural conversation. The assistant remembers your previous requests for a seamless experience.',
   },
 ];
 
@@ -77,9 +77,9 @@ export default function Home() {
     <Box sx={{ display: 'flex', flexDirection: 'column', gap: 4, mt: 2 }}>
       <div>
         <Typography variant="h1" gutterBottom>
-          Cook smarter with <font color="#e78310">Sous Duckling</font>
+          Master Your Kitchen with AI
         </Typography>
-        <Typography>I'm your tiny duckling sous-chef. Tell me what you're craving, and I'll fetch the perfect recipe, tweak the flavors, and guide you every step of the way. 💛</Typography>
+        <Typography>Your intelligent culinary companion. Get personalized recipes, instant substitutions, and step-by-step guidance tailored to your taste</Typography>
       </div>
 
       <Box sx={{ display: 'flex', gap: 2, mt: 1 }}>
@@ -90,7 +90,7 @@ export default function Home() {
           to="/chat"
           sx={{ px: 3, py: 1.2 }}
         >
-          Start Chatting
+          Get Started
         </Button>
 
         <Button
@@ -98,7 +98,7 @@ export default function Home() {
           size="large"
           sx={{ px: 3, py: 1.2 }}
         >
-          Learn More
+          How it Works
         </Button>
       </Box>
 

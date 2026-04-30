@@ -1,4 +1,4 @@
-# Sous Duckling : an AI-Assisted Recipe Assistant
+# An AI-Assisted Recipe Assistant
 
 A smart conversational recipe assistant! Users can ask for recipes, get ingredients and step-by-step instructions, declare dislikes or missing ingredients, and receive suggested substitutions. Conversation context is stored per session.
 
@@ -11,7 +11,7 @@ Requirements: Python 3.10+
 1. Create a virtual environment and install deps:
 
 ```
-cd sous-duckling-recipe-assistant
+cd AI-recipe-assistant
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -21,7 +21,7 @@ pip install -r requirements.txt
 Install PostgreSQL if you haven't already.
 Create the database in PostgreSQL:
 ```
-createdb sous_duckling_db
+createdb smart_recipe_db
 ```
 
 Configure Environment: 
@@ -29,12 +29,11 @@ Create a .env file in the project root directory. Add your database URL
 Note: Use the format below, replacing YOUR_PASSWORD with your actual local DB password
 ```
 # Format: postgresql+asyncpg://user:password@host/dbname
-DATABASE_URL="postgresql+asyncpg://postgres:YOUR_PASSWORD@localhost/sous_duckling_db"
+DATABASE_URL="postgresql+asyncpg://postgres:YOUR_PASSWORD@localhost/smart_recipe_db"
 ```
 
 Run Migrations: Apply the database schema using Alembic
 ```
-cd backend
 alembic upgrade head
 ```
 

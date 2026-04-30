@@ -14,7 +14,7 @@ export default function Chat() {
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
-      text: "Hi! Ask me for a recipe, e.g., 'recipe for lasagna'."
+      text: "What are we cooking today? (e.g., keto dinner ideas)."
     }
   ]);
   const [recipe, setRecipe] = useState(null);
@@ -91,11 +91,10 @@ export default function Chat() {
       {/* Header */}
       <Box sx={{ mb: 3 }}>
         <Typography variant="h1" gutterBottom>
-          Chat with <span style={{ color: '#e78310' }}>Sous Duckling</span>
+          Chat with your Assistant
         </Typography>
         <Typography>
-          Ask away, chef! I've got recipes to share, ingredients to adjust,
-          and culinary magic to help you whip up something delicious. 💛
+         Your intelligent culinary companion. Ask for a recipe, request substitutions, or get help with meal planning.
         </Typography>
       </Box>
 
@@ -144,7 +143,7 @@ export default function Chat() {
           >
             <Box
               sx={{
-                background: 'linear-gradient(90deg, #FF8A00 0%, #FFC34D 100%)',
+                backgroundColor: '#3B82F6',
                 color: 'white',
                 px: 2,
                 py: 1.2,
@@ -155,7 +154,7 @@ export default function Chat() {
                 letterSpacing: '0.5px',
               }}
             >
-              Quack & Cook Chat
+              Smart Recipe Assistant
             </Box>
 
             <ChatUI messages={messages} onSend={sendMessage} />

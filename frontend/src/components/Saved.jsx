@@ -129,9 +129,9 @@ export default function Saved() {
         <Box sx={{ display: 'flex', flexDirection: 'column', gap: 4, mt: 2 }}>
             <div>
                 <Typography variant="h1" gutterBottom>
-                Your <font color="#e78310">Cookbook</font>
+                Saved Recipes
                 </Typography>
-                <Typography>A place for your favorite recipes to live, grow, and inspire your next meal. 💛</Typography>
+                <Typography>Your personal culinary library. Access your favorite AI-generated creations and curated classics in one place.</Typography>
             </div>
 
             {items.length === 0 ? (

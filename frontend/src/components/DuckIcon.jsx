@@ -3,12 +3,51 @@ import { SvgIcon } from "@mui/material";
 
 export default function DuckIcon(props) {
   return (
-    <SvgIcon {...props} viewBox="0 0 70 70">
-      {/* Duck head */}
-      <circle cx="35" cy="35" r="25" fill="#FFD966" />
-      <circle cx="28" cy="30" r="4" fill="#000" />
-      <circle cx="42" cy="30" r="4" fill="#000" />
-      <ellipse cx="35" cy="45" rx="12" ry="6" fill="#FF8A00" />
+    <SvgIcon {...props} viewBox="0 0 24 24">
+      {/* Outer Plate Rim */}
+      <circle 
+        cx="12" 
+        cy="12" 
+        r="10" 
+        fill="white" 
+        stroke="#CCCCCC" 
+        strokeWidth="1" 
+      />
+      {/* Inner Plate Bowl */}
+      <circle 
+        cx="12" 
+        cy="12" 
+        r="7.5" 
+        fill="#F0F0F0" 
+        stroke="#DDDDDD" 
+        strokeWidth="0.5" 
+      />
+      
+      {/* Food Items */}
+      {/* Main food pile (e.g., rice/pasta) - using the recipe accent color */}
+      <circle 
+        cx="11" 
+        cy="11.5" 
+        r="3.5" 
+        fill="#e78310" 
+      />
+      
+      {/* Protein/Vegetable side 1 */}
+      <ellipse 
+        cx="14.5" 
+        cy="10.5" 
+        rx="2.2" 
+        ry="1.8" 
+        fill="#BFBFBF" 
+      />
+      
+      {/* Vegetable side 2 */}
+      <circle 
+        cx="13" 
+        cy="14.5" 
+        r="1.7" 
+        fill="#A0A0A0" 
+      />
     </SvgIcon>
   );
 }
